@@ -41,7 +41,7 @@ Para ejecutar una versión ya compilada, se necesita .NET 10 Desktop Runtime en 
 ## Obtener el código
 
 ```powershell
-git clone https://github.com/AbrahamzzZ/AppBuyWindows.git
+git clone https://github.com/AbrahamzzZ/SistemaVentas.git
 cd AppBuyWindows
 ```
 
